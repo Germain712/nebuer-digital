@@ -1,0 +1,10 @@
+<svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #006D77; }
+    .ring { fill: none; stroke: #5FD3C6; stroke-width: 3; }
+    .letters { fill: #FFE58A; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 26px; }
+  </style>
+  <circle cx="40" cy="40" r="32" class="bg"/>
+  <circle cx="40" cy="40" r="26" class="ring"/>
+  <text x="22" y="47" class="letters">NG</text>
+</svg>
